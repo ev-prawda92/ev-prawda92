@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v2/hero-dark.jpg">
-  <img alt="Evan Prawda. I design and direct AI products." src="assets/v2/hero-light.jpg" width="100%">
+  <img alt="Evan Prawda. We design and direct AI products." src="assets/v2/hero-light.jpg" width="100%">
 </picture>
 
 <br>
